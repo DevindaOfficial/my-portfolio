@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#818cf8"/>
+      <stop offset="50%"  stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <!-- Background rounded rect -->
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- Subtle border glow -->
+  <rect width="62" height="62" x="1" y="1" rx="13" fill="none"
+        stroke="url(#grad)" stroke-width="1.5" opacity="0.5"/>
+  <!-- Bold "D" letter -->
+  <text x="33" y="47"
+        text-anchor="middle"
+        font-family="Arial Black, Helvetica Neue, sans-serif"
+        font-weight="900"
+        font-size="42"
+        fill="url(#grad)">D</text>
+</svg>
